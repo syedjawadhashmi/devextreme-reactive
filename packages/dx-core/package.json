@@ -1,6 +1,6 @@
 {
   "name": "@devexpress/dx-core",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "Core library for DevExtreme Reactive Components",
   "author": {
     "name": "Developer Express Inc.",
@@ -33,8 +33,8 @@
     "test": "jest",
     "test:watch": "jest --watch",
     "test:coverage": "jest --coverage",
-    "build": "rollup -c rollup.config.js",
-    "build:watch": "rollup -c rollup.config.js -w",
+    "build": "node init && rollup -c rollup.config.js",
+    "build:watch": "node init && rollup -c rollup.config.js -w",
     "lint": "eslint \"src/**\"",
     "lint:fix": "yarn run lint -- --fix"
   },

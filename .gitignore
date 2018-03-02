@@ -2,7 +2,6 @@
 **/dist
 
 # IDE
-.vscode
 
 # Node
 **/node_modules
@@ -20,3 +19,4 @@
 # Demos
 /packages/dx-react-demos/src/demo-registry.js
 /packages/dx-react-demos/src/**/*.g*
+config.bat
