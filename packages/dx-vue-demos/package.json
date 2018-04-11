@@ -1,7 +1,7 @@
 {
   "private": true,
   "name": "@devexpress/dx-vue-demos",
-  "version": "1.1.1",
+  "version": "1.1.2",
   "description": "DevExtreme Vue Components Demos",
   "author": {
     "name": "Developer Express Inc.",
@@ -10,12 +10,12 @@
   "license": "SEE LICENSE IN README.md",
   "main": "index.js",
   "scripts": {
-    "build:watch": "webpack-dev-server --env",
+    "build:watch": "node init && webpack-dev-server --env",
     "lint": "eslint \"src/**/*.{js,jsx}\"",
     "lint:fix": "yarn run lint -- --fix"
   },
   "dependencies": {
-    "@devexpress/dx-vue-core": "1.1.1",
+    "@devexpress/dx-vue-core": "1.1.2",
     "babel-polyfill": "^6.26.0",
     "vue": "^2.5.16"
   },

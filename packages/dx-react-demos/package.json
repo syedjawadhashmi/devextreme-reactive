@@ -1,7 +1,7 @@
 {
   "private": true,
   "name": "@devexpress/dx-react-demos",
-  "version": "1.1.1",
+  "version": "1.1.2",
   "description": "DevExtreme React Components Demos",
   "author": {
     "name": "Developer Express Inc.",
@@ -13,11 +13,11 @@
     "test": "jest",
     "test:watch": "jest --watch",
     "test:coverage": "jest --coverage",
-    "build:generator": "node generate-demos.js",
-    "build": "yarn run build:generator && webpack --env",
-    "build:prod": "yarn run build:generator && webpack --env.production",
-    "build:watch:generator": "nodemon --exec \"yarn run build:generator\" --watch \"src/demo-sources/**/*\" --ignore \"**/*.g.jsx\"  --ignore \"**/*.g.test.jsx\" --watch \"src/theme-sources/*/demo-source-data.json\" --watch \"generate-demos.js\" --ext js,jsx,jsxt,json,ts,tsx,tsxt",
-    "build:watch": "concurrently \"yarn run build:watch:generator\" \"webpack-dev-server --env\"",
+    "build:generator": "node init && node generate-demos.js",
+    "build": "node init && yarn run build:generator && webpack --env",
+    "build:prod": "node init && yarn run build:generator && webpack --env.production",
+    "build:watch:generator": "node init && nodemon --exec \"yarn run build:generator\" --watch \"src/demo-sources/**/*\" --ignore \"**/*.g.jsx\"  --ignore \"**/*.g.test.jsx\" --watch \"src/theme-sources/*/demo-source-data.json\" --watch \"generate-demos.js\" --ext js,jsx,jsxt,json,ts,tsx,tsxt",
+    "build:watch": "node init && concurrently \"yarn run build:watch:generator\" \"webpack-dev-server --env\"",
     "lint": "eslint \"src/**/*.{js,jsx}\"",
     "lint:fix": "yarn run lint -- --fix"
   },
@@ -45,11 +45,11 @@
     ]
   },
   "dependencies": {
-    "@devexpress/dx-react-core": "1.1.1",
-    "@devexpress/dx-react-grid": "1.1.1",
-    "@devexpress/dx-react-grid-bootstrap3": "1.1.1",
-    "@devexpress/dx-react-grid-bootstrap4": "1.1.1",
-    "@devexpress/dx-react-grid-material-ui": "1.1.1",
+    "@devexpress/dx-react-core": "1.1.2",
+    "@devexpress/dx-react-grid": "1.1.2",
+    "@devexpress/dx-react-grid-bootstrap3": "1.1.2",
+    "@devexpress/dx-react-grid-bootstrap4": "1.1.2",
+    "@devexpress/dx-react-grid-material-ui": "1.1.2",
     "@material-ui/icons": "1.0.0-beta.42",
     "@types/react": "^16.0.40",
     "@types/react-dom": "^16.0.4",
@@ -69,7 +69,7 @@
     "whatwg-fetch": "^2.0.3"
   },
   "devDependencies": {
-    "@devexpress/dx-testing": "1.1.1",
+    "@devexpress/dx-testing": "1.1.2",
     "@types/jest": "^22.2.0",
     "awesome-typescript-loader": "^4.0.1",
     "babel-core": "^6.26.0",
