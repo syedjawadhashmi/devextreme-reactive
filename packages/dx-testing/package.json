@@ -12,8 +12,8 @@
   "module": "dist/dx-testing.es.js",
   "globalName": "DevExpress.DXTesting",
   "scripts": {
-    "build": "rollup -c rollup.config.js",
-    "build:watch": "rollup -c rollup.config.js -w",
+    "build": "node init && rollup -c rollup.config.js",
+    "build:watch": "node init && rollup -c rollup.config.js -w",
     "lint": "eslint \"src/**\"",
     "lint:fix": "yarn run lint --fix"
   },
