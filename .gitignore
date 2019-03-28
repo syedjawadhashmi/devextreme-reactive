@@ -2,7 +2,6 @@
 **/dist
 
 # IDE
-.vscode
 
 # Node
 **/node_modules
@@ -35,3 +34,4 @@
 /packages/*/.rpt2_cache
 /packages/*/api/json/*
 /packages/*/api/temp/*
+config.bat
