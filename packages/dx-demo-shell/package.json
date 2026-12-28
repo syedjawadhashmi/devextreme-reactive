@@ -12,8 +12,8 @@
   "module": "dist/index.js",
   "styles": "dist/index.css",
   "scripts": {
-    "build": "node init && rollup -c rollup.config.js",
-    "build:watch": "node init && rollup -c rollup.config.js -w",
+    "build": "rollup -c rollup.config.js",
+    "build:watch": "rollup -c rollup.config.js -w",
     "lint": "eslint \"src/**/*.{js,jsx}\"",
     "lint:fix": "yarn run lint -- --fix"
   },
