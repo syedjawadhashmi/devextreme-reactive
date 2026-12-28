@@ -10,7 +10,7 @@
   "license": "SEE LICENSE IN README.md",
   "main": "index.js",
   "scripts": {
-    "build:watch": "node init && webpack-dev-server --env",
+    "build:watch": "webpack-dev-server --env",
     "lint": "eslint \"src/**/*.{js,jsx}\"",
     "lint:fix": "yarn run lint -- --fix"
   },
